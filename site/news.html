@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News — Legend of YMIR</title>
+<meta name="description" content="Announcements, events and patch notes from the nine realms.">
+<meta property="og:title" content="News — Legend of YMIR">
+<meta property="og:description" content="Announcements, events and patch notes from the nine realms.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+
+<!-- Site header. Duplicated verbatim across the 9 pages; edit with sed -i across site/*.html,
+     or move to a templating layer if it starts drifting. -->
+<header class="hdr sticky-hdr">
+  <a class="lock" href="index.html" aria-label="Legend of YMIR, home">
+    <span class="mark" aria-hidden="true"><i></i><i></i></span>
+    <span class="wordmark"><b>YMIR</b><small>LEGEND OF</small></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">World</a>
+    <a href="classes.html">Classes</a>
+    <a href="features.html">Features</a>
+    <a href="news.html" aria-current="page">News</a>
+    <a href="rankings.html">Rankings</a>
+    <a href="market.html">Market</a>
+    <a href="esports.html">Esports</a>
+    <a href="download.html">Download</a>
+  </nav>
+  <div class="hdr-right">
+    <span class="pill"><i class="dot" aria-hidden="true"></i><span>3 SERVERS LIVE</span></span>
+    <a class="signin" href="account.html">Sign in</a>
+    <a class="cta-hdr" href="account.html">Pre-register</a>
+  </div>
+  <details class="mnav">
+    <summary aria-label="Menu"><i></i><i></i></summary>
+    <div class="mnav-sheet">
+      <a href="index.html">World</a>
+      <a href="classes.html">Classes</a>
+      <a href="features.html">Features</a>
+      <a href="news.html" aria-current="page">News</a>
+      <a href="rankings.html">Rankings</a>
+      <a href="market.html">Market</a>
+      <a href="esports.html">Esports</a>
+      <a href="download.html">Download</a>
+      <a class="btn btn-gold" href="account.html">Pre-register free</a>
+    </div>
+  </details>
+</header>
+
+<main id="main">
+<div class="page">
+  <div class="eyebrow" style="margin-bottom:14px;">Newsroom</div>
+  <h2 class="h2" style="margin-bottom:32px;">Announcements &amp; patch notes</h2>
+  <div class="tabs" role="group" aria-label="Filter news">
+      <button class="tab" aria-pressed="true" data-cat="all">All</button>
+      <button class="tab" aria-pressed="false" data-cat="notices">Notices</button>
+      <button class="tab" aria-pressed="false" data-cat="events">Events</button>
+      <button class="tab" aria-pressed="false" data-cat="updates">Updates</button>
+  </div>
+  <div class="news-body">
+    <div class="news-list" id="news-list">
+        <a class="news-row" href="#" data-cat="notices">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Game Announcement</span><b>August 18th — New Event Round-Up</b></span>
+          <span class="date">2026.08.18</span>
+        </a>
+        <a class="news-row" href="#" data-cat="notices">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Notice</span><b>300 Days of Glory: Warrior’s Choice golden weekend hot time</b></span>
+          <span class="date">2026.08.16</span>
+        </a>
+        <a class="news-row" href="#" data-cat="updates">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Update</span><b>Valhalla Letter: a leap toward greater glory, second-half roadmap</b></span>
+          <span class="date">2026.08.12</span>
+        </a>
+        <a class="news-row" href="#" data-cat="events">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Event</span><b>Voice of YMIR campaign is now open</b></span>
+          <span class="date">2026.08.09</span>
+        </a>
+        <a class="news-row" href="#" data-cat="events">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Event</span><b>Season champions × gear-up epic prize giveaway</b></span>
+          <span class="date">2026.08.04</span>
+        </a>
+        <a class="news-row" href="#" data-cat="updates">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Update</span><b>Ultra-fast growth server ‘Bootcamp’ now open</b></span>
+          <span class="date">2026.07.29</span>
+        </a>
+        <a class="news-row" href="#" data-cat="notices">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="ttl"><span class="cat">Notice</span><b>Scheduled maintenance — inter-server reset cycle 14</b></span>
+          <span class="date">2026.07.24</span>
+        </a>
+      <p class="empty" hidden>No posts in this category yet.</p>
+      <nav class="pager" aria-label="Pagination">
+        <a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">3</a><a href="#">4</a>
+        <a href="#" aria-label="Next page">›</a>
+      </nav>
+    </div>
+    <aside class="side">
+      <div class="card card-gold">
+        <div class="label" style="color:var(--gold);letter-spacing:.26em;">Valhalla Letter</div>
+        <h3>A Leap Toward Greater Glory</h3>
+        <p>The second-half update roadmap, straight from the studio.</p>
+        <a class="btn-link" href="#">Read the letter →</a>
+      </div>
+      <div class="card">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px;">
+          <i class="dot dot-red" aria-hidden="true"></i>
+          <span class="label" style="color:var(--t-body);">Live now</span>
+        </div>
+          <a class="stream" href="#"><span class="thumb" aria-hidden="true"></span>
+            <span class="m"><b>Road to level 70 — hunt, grind, progress</b><small>jaceDyGaming · YouTube</small></span></a>
+          <a class="stream" href="#"><span class="thumb" aria-hidden="true"></span>
+            <span class="m"><b>Drops enabled — Bootcamp server day 3</b><small>daopa · Twitch</small></span></a>
+          <a class="stream" href="#"><span class="thumb" aria-hidden="true"></span>
+            <span class="m"><b>Ymir BR — siege night, cycle 14</b><small>severancebr · Twitch</small></span></a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-top">
+    <div>
+      <div class="wm">LEGEND OF YMIR</div>
+      <p>Concept mockup — original design, not affiliated with the live site.</p>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Discord">DC</a><a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
+  <div class="policy">
+    <a href="#">Customer Center</a><a href="#">Terms of Use</a><a href="#">Privacy Policy</a>
+    <a href="#">Operations Policy</a><a href="#">Cookie Policy</a>
+    <span class="sp"></span><small>&copy; Concept</small>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Sections">
+  <a href="index.html">World</a>
+  <a href="classes.html">Classes</a>
+  <a href="news.html" aria-current="page">News</a>
+  <a href="market.html">Market</a>
+</nav>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

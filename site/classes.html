@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Classes — Legend of YMIR</title>
+<meta name="description" content="Six classes, six fates. Compare Berserker, Skald, Volva, Warlord, Archer and Rune Fighter before you claim your name.">
+<meta property="og:title" content="Classes — Legend of YMIR">
+<meta property="og:description" content="Six classes, six fates. Compare Berserker, Skald, Volva, Warlord, Archer and Rune Fighter before you claim your name.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+
+<!-- Site header. Duplicated verbatim across the 9 pages; edit with sed -i across site/*.html,
+     or move to a templating layer if it starts drifting. -->
+<header class="hdr sticky-hdr">
+  <a class="lock" href="index.html" aria-label="Legend of YMIR, home">
+    <span class="mark" aria-hidden="true"><i></i><i></i></span>
+    <span class="wordmark"><b>YMIR</b><small>LEGEND OF</small></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">World</a>
+    <a href="classes.html" aria-current="page">Classes</a>
+    <a href="features.html">Features</a>
+    <a href="news.html">News</a>
+    <a href="rankings.html">Rankings</a>
+    <a href="market.html">Market</a>
+    <a href="esports.html">Esports</a>
+    <a href="download.html">Download</a>
+  </nav>
+  <div class="hdr-right">
+    <span class="pill"><i class="dot" aria-hidden="true"></i><span>3 SERVERS LIVE</span></span>
+    <a class="signin" href="account.html">Sign in</a>
+    <a class="cta-hdr" href="account.html">Pre-register</a>
+  </div>
+  <details class="mnav">
+    <summary aria-label="Menu"><i></i><i></i></summary>
+    <div class="mnav-sheet">
+      <a href="index.html">World</a>
+      <a href="classes.html" aria-current="page">Classes</a>
+      <a href="features.html">Features</a>
+      <a href="news.html">News</a>
+      <a href="rankings.html">Rankings</a>
+      <a href="market.html">Market</a>
+      <a href="esports.html">Esports</a>
+      <a href="download.html">Download</a>
+      <a class="btn btn-gold" href="account.html">Pre-register free</a>
+    </div>
+  </details>
+</header>
+
+<main id="main">
+<div class="cls">
+  <div class="cls-rail">
+    <div class="cls-rail-hd">
+      <div class="eyebrow">Classes</div>
+      <div class="t">Choose your fate</div>
+    </div>
+    <div class="cls-rail-list" role="tablist" aria-label="Classes">
+      <button class="cls-row" role="tab" id="tab-berserker" aria-selected="true"
+              aria-controls="panel-berserker" data-slug="berserker" tabindex="0">
+        <span class="rune-tile" aria-hidden="true">ᚱ</span>
+        <span class="nm"><b>Berserker</b><small>Melee · Bruiser</small></span>
+      </button>
+      <button class="cls-row" role="tab" id="tab-skald" aria-selected="false"
+              aria-controls="panel-skald" data-slug="skald" tabindex="-1">
+        <span class="rune-tile" aria-hidden="true">ᛊ</span>
+        <span class="nm"><b>Skald</b><small>Support · Buffs</small></span>
+      </button>
+      <button class="cls-row" role="tab" id="tab-volva" aria-selected="false"
+              aria-controls="panel-volva" data-slug="volva" tabindex="-1">
+        <span class="rune-tile" aria-hidden="true">ᚹ</span>
+        <span class="nm"><b>Volva</b><small>Caster · Control</small></span>
+      </button>
+      <button class="cls-row" role="tab" id="tab-warlord" aria-selected="false"
+              aria-controls="panel-warlord" data-slug="warlord" tabindex="-1">
+        <span class="rune-tile" aria-hidden="true">ᛏ</span>
+        <span class="nm"><b>Warlord</b><small>Tank · Commander</small></span>
+      </button>
+      <button class="cls-row" role="tab" id="tab-archer" aria-selected="false"
+              aria-controls="panel-archer" data-slug="archer" tabindex="-1">
+        <span class="rune-tile" aria-hidden="true">ᛇ</span>
+        <span class="nm"><b>Archer</b><small>Ranged · Burst</small></span>
+      </button>
+      <button class="cls-row" role="tab" id="tab-runefighter" aria-selected="false"
+              aria-controls="panel-runefighter" data-slug="runefighter" tabindex="-1">
+        <span class="rune-tile" aria-hidden="true">ᚷ</span>
+        <span class="nm"><b>Rune Fighter</b><small>Hybrid · Scaling</small></span>
+      </button>
+    </div>
+  </div>
+  <div class="cls-stage">
+    <div class="hatch" aria-hidden="true"></div>
+    <div class="cls-render"><span>CHARACTER RENDER · PNG</span></div>
+    <div class="cls-panel" role="tabpanel" id="panel-berserker" aria-labelledby="tab-berserker">
+      <div class="eyebrow">Ruthless and bloodthirsty</div>
+      <h2>Berserker</h2>
+      <p class="desc">A frenzied destroyer who craves only ruin, drenching the field in the blood of his enemies. Rage is both his weapon and his wound.</p>
+      <div class="bars">
+          <div class="bar"><span class="k">Power</span>
+            <span class="track"><span class="fill" style="width:92%"></span></span>
+            <span class="v">92</span></div>
+          <div class="bar"><span class="k">Defense</span>
+            <span class="track"><span class="fill" style="width:64%"></span></span>
+            <span class="v">64</span></div>
+          <div class="bar"><span class="k">Speed</span>
+            <span class="track"><span class="fill" style="width:58%"></span></span>
+            <span class="v">58</span></div>
+          <div class="bar"><span class="k">Utility</span>
+            <span class="track"><span class="fill" style="width:31%"></span></span>
+            <span class="v">31</span></div>
+      </div>
+      <div class="cls-btns">
+        <button class="btn btn-solid" type="button" data-video="berserker">
+          <svg width="9" height="10" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M0 0l10 5.5L0 11z"/></svg>
+          Skill showcase
+        </button>
+        <a class="btn btn-ghost" href="account.html?class=berserker">Reserve this class</a>
+      </div>
+    </div>
+    <div class="cls-panel" role="tabpanel" id="panel-skald" aria-labelledby="tab-skald" hidden>
+      <div class="eyebrow">Verse that moves armies</div>
+      <h2>Skald</h2>
+      <p class="desc">A war-poet whose sagas harden the shield wall. Every line sung is a blessing on his kin and a curse on the rest.</p>
+      <div class="bars">
+          <div class="bar"><span class="k">Power</span>
+            <span class="track"><span class="fill" style="width:48%"></span></span>
+            <span class="v">48</span></div>
+          <div class="bar"><span class="k">Defense</span>
+            <span class="track"><span class="fill" style="width:52%"></span></span>
+            <span class="v">52</span></div>
+          <div class="bar"><span class="k">Speed</span>
+            <span class="track"><span class="fill" style="width:66%"></span></span>
+            <span class="v">66</span></div>
+          <div class="bar"><span class="k">Utility</span>
+            <span class="track"><span class="fill" style="width:95%"></span></span>
+            <span class="v">95</span></div>
+      </div>
+      <div class="cls-btns">
+        <button class="btn btn-solid" type="button" data-video="skald">
+          <svg width="9" height="10" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M0 0l10 5.5L0 11z"/></svg>
+          Skill showcase
+        </button>
+        <a class="btn btn-ghost" href="account.html?class=skald">Reserve this class</a>
+      </div>
+    </div>
+    <div class="cls-panel" role="tabpanel" id="panel-volva" aria-labelledby="tab-volva" hidden>
+      <div class="eyebrow">Seer of coming ruin</div>
+      <h2>Volva</h2>
+      <p class="desc">She reads the threads of fate and cuts the ones she dislikes. Curses, snares and prophecy turned into a battle plan.</p>
+      <div class="bars">
+          <div class="bar"><span class="k">Power</span>
+            <span class="track"><span class="fill" style="width:84%"></span></span>
+            <span class="v">84</span></div>
+          <div class="bar"><span class="k">Defense</span>
+            <span class="track"><span class="fill" style="width:38%"></span></span>
+            <span class="v">38</span></div>
+          <div class="bar"><span class="k">Speed</span>
+            <span class="track"><span class="fill" style="width:55%"></span></span>
+            <span class="v">55</span></div>
+          <div class="bar"><span class="k">Utility</span>
+            <span class="track"><span class="fill" style="width:78%"></span></span>
+            <span class="v">78</span></div>
+      </div>
+      <div class="cls-btns">
+        <button class="btn btn-solid" type="button" data-video="volva">
+          <svg width="9" height="10" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M0 0l10 5.5L0 11z"/></svg>
+          Skill showcase
+        </button>
+        <a class="btn btn-ghost" href="account.html?class=volva">Reserve this class</a>
+      </div>
+    </div>
+    <div class="cls-panel" role="tabpanel" id="panel-warlord" aria-labelledby="tab-warlord" hidden>
+      <div class="eyebrow">The wall that answers</div>
+      <h2>Warlord</h2>
+      <p class="desc">The line holds because he stands on it. Banners, taunts and a shield the size of a door.</p>
+      <div class="bars">
+          <div class="bar"><span class="k">Power</span>
+            <span class="track"><span class="fill" style="width:70%"></span></span>
+            <span class="v">70</span></div>
+          <div class="bar"><span class="k">Defense</span>
+            <span class="track"><span class="fill" style="width:96%"></span></span>
+            <span class="v">96</span></div>
+          <div class="bar"><span class="k">Speed</span>
+            <span class="track"><span class="fill" style="width:42%"></span></span>
+            <span class="v">42</span></div>
+          <div class="bar"><span class="k">Utility</span>
+            <span class="track"><span class="fill" style="width:60%"></span></span>
+            <span class="v">60</span></div>
+      </div>
+      <div class="cls-btns">
+        <button class="btn btn-solid" type="button" data-video="warlord">
+          <svg width="9" height="10" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M0 0l10 5.5L0 11z"/></svg>
+          Skill showcase
+        </button>
+        <a class="btn btn-ghost" href="account.html?class=warlord">Reserve this class</a>
+      </div>
+    </div>
+    <div class="cls-panel" role="tabpanel" id="panel-archer" aria-labelledby="tab-archer" hidden>
+      <div class="eyebrow">Death at four hundred paces</div>
+      <h2>Archer</h2>
+      <p class="desc">Wind, distance and patience. The battle is decided before the enemy knows it has begun.</p>
+      <div class="bars">
+          <div class="bar"><span class="k">Power</span>
+            <span class="track"><span class="fill" style="width:88%"></span></span>
+            <span class="v">88</span></div>
+          <div class="bar"><span class="k">Defense</span>
+            <span class="track"><span class="fill" style="width:34%"></span></span>
+            <span class="v">34</span></div>
+          <div class="bar"><span class="k">Speed</span>
+            <span class="track"><span class="fill" style="width:90%"></span></span>
+            <span class="v">90</span></div>
+          <div class="bar"><span class="k">Utility</span>
+            <span class="track"><span class="fill" style="width:46%"></span></span>
+            <span class="v">46</span></div>
+      </div>
+      <div class="cls-btns">
+        <button class="btn btn-solid" type="button" data-video="archer">
+          <svg width="9" height="10" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M0 0l10 5.5L0 11z"/></svg>
+          Skill showcase
+        </button>
+        <a class="btn btn-ghost" href="account.html?class=archer">Reserve this class</a>
+      </div>
+    </div>
+    <div class="cls-panel" role="tabpanel" id="panel-runefighter" aria-labelledby="tab-runefighter" hidden>
+      <div class="eyebrow">Steel inscribed with law</div>
+      <h2>Rune Fighter</h2>
+      <p class="desc">Carves runes mid-swing, rewriting the rules of the duel as it happens. Slow to master, impossible to answer.</p>
+      <div class="bars">
+          <div class="bar"><span class="k">Power</span>
+            <span class="track"><span class="fill" style="width:76%"></span></span>
+            <span class="v">76</span></div>
+          <div class="bar"><span class="k">Defense</span>
+            <span class="track"><span class="fill" style="width:70%"></span></span>
+            <span class="v">70</span></div>
+          <div class="bar"><span class="k">Speed</span>
+            <span class="track"><span class="fill" style="width:62%"></span></span>
+            <span class="v">62</span></div>
+          <div class="bar"><span class="k">Utility</span>
+            <span class="track"><span class="fill" style="width:84%"></span></span>
+            <span class="v">84</span></div>
+      </div>
+      <div class="cls-btns">
+        <button class="btn btn-solid" type="button" data-video="runefighter">
+          <svg width="9" height="10" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M0 0l10 5.5L0 11z"/></svg>
+          Skill showcase
+        </button>
+        <a class="btn btn-ghost" href="account.html?class=runefighter">Reserve this class</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-top">
+    <div>
+      <div class="wm">LEGEND OF YMIR</div>
+      <p>Concept mockup — original design, not affiliated with the live site.</p>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Discord">DC</a><a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
+  <div class="policy">
+    <a href="#">Customer Center</a><a href="#">Terms of Use</a><a href="#">Privacy Policy</a>
+    <a href="#">Operations Policy</a><a href="#">Cookie Policy</a>
+    <span class="sp"></span><small>&copy; Concept</small>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Sections">
+  <a href="index.html">World</a>
+  <a href="classes.html" aria-current="page">Classes</a>
+  <a href="news.html">News</a>
+  <a href="market.html">Market</a>
+</nav>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

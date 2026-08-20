@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pre-register — Legend of YMIR</title>
+<meta name="description" content="Claim your founder slot: lock your name, your class and the launch-day reward bundle.">
+<meta property="og:title" content="Pre-register — Legend of YMIR">
+<meta property="og:description" content="Claim your founder slot: lock your name, your class and the launch-day reward bundle.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+
+<!-- Site header. Duplicated verbatim across the 9 pages; edit with sed -i across site/*.html,
+     or move to a templating layer if it starts drifting. -->
+<header class="hdr sticky-hdr">
+  <a class="lock" href="index.html" aria-label="Legend of YMIR, home">
+    <span class="mark" aria-hidden="true"><i></i><i></i></span>
+    <span class="wordmark"><b>YMIR</b><small>LEGEND OF</small></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">World</a>
+    <a href="classes.html">Classes</a>
+    <a href="features.html">Features</a>
+    <a href="news.html">News</a>
+    <a href="rankings.html">Rankings</a>
+    <a href="market.html">Market</a>
+    <a href="esports.html">Esports</a>
+    <a href="download.html">Download</a>
+  </nav>
+  <div class="hdr-right">
+    <span class="pill"><i class="dot" aria-hidden="true"></i><span>3 SERVERS LIVE</span></span>
+    <a class="signin" href="account.html">Sign in</a>
+    <a class="cta-hdr" href="account.html">Pre-register</a>
+  </div>
+  <details class="mnav">
+    <summary aria-label="Menu"><i></i><i></i></summary>
+    <div class="mnav-sheet">
+      <a href="index.html">World</a>
+      <a href="classes.html">Classes</a>
+      <a href="features.html">Features</a>
+      <a href="news.html">News</a>
+      <a href="rankings.html">Rankings</a>
+      <a href="market.html">Market</a>
+      <a href="esports.html">Esports</a>
+      <a href="download.html">Download</a>
+      <a class="btn btn-gold" href="account.html">Pre-register free</a>
+    </div>
+  </details>
+</header>
+
+<main id="main">
+<div class="page acct">
+  <div>
+    <div class="eyebrow" style="margin-bottom:14px;">Account</div>
+    <h2 class="h2" style="font-size:42px;margin-bottom:10px;">Claim your founder slot</h2>
+    <p class="body-s" style="max-width:460px;margin-bottom:34px;">Pre-register now to lock your name, your class and the launch-day reward bundle.</p>
+    <form class="form" id="prereg" novalidate>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" name="email" id="email" placeholder="jarl@midgard.io"
+               autocomplete="email" required aria-describedby="email-err">
+        <span class="err" id="email-err" role="alert"></span>
+      </label>
+      <label class="field">
+        <span>Reserve character name</span>
+        <input type="text" name="name" id="cname" placeholder="Skadi" autocomplete="off"
+               required minlength="2" maxlength="16" aria-describedby="cname-err">
+        <span class="err" id="cname-err" role="alert"></span>
+      </label>
+      <div class="field">
+        <span id="pick-label">Starting class</span>
+        <div class="picks" role="radiogroup" aria-labelledby="pick-label">
+            <button class="pick" type="button" role="radio" aria-checked="true"
+                    aria-pressed="true" data-slug="berserker">Berserker</button>
+            <button class="pick" type="button" role="radio" aria-checked="false"
+                    aria-pressed="false" data-slug="skald">Skald</button>
+            <button class="pick" type="button" role="radio" aria-checked="false"
+                    aria-pressed="false" data-slug="volva">Volva</button>
+            <button class="pick" type="button" role="radio" aria-checked="false"
+                    aria-pressed="false" data-slug="warlord">Warlord</button>
+            <button class="pick" type="button" role="radio" aria-checked="false"
+                    aria-pressed="false" data-slug="archer">Archer</button>
+            <button class="pick" type="button" role="radio" aria-checked="false"
+                    aria-pressed="false" data-slug="runefighter">Rune Fighter</button>
+        </div>
+      </div>
+      <button class="submit" type="submit">Pre-register</button>
+      <span class="fine">By continuing you agree to the <a href="#">terms of use</a> and <a href="#">privacy policy</a>.</span>
+      <p class="done" id="done" role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:14px;">
+    <div class="wallet" id="wallet">
+      <div class="wallet-hd">
+        <span class="label" style="color:var(--gold);">Wallet</span>
+        <span class="st" id="wallet-st">● connected</span>
+      </div>
+      <div class="addr" id="wallet-addr">0x7f2e…a41c</div>
+      <div class="bal"><b id="wallet-bal">1,284.60</b><span>WEMIX</span></div>
+      <div class="usd" id="wallet-usd">≈ $1,041.52 USD</div>
+      <button class="connect" id="wallet-btn" type="button" hidden>Connect wallet</button>
+    </div>
+    <div class="card">
+      <div class="label" style="margin-bottom:16px;">Founder rewards</div>
+        <div class="perk"><i>I</i><span>Founder title and name reservation</span></div>
+        <div class="perk"><i>II</i><span>Launch-day mount: Ashmane Warhorse</span></div>
+        <div class="perk"><i>III</i><span>30-day growth booster</span></div>
+        <div class="perk"><i>IV</i><span>Exclusive rune cosmetic set</span></div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-top">
+    <div>
+      <div class="wm">LEGEND OF YMIR</div>
+      <p>Concept mockup — original design, not affiliated with the live site.</p>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Discord">DC</a><a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
+  <div class="policy">
+    <a href="#">Customer Center</a><a href="#">Terms of Use</a><a href="#">Privacy Policy</a>
+    <a href="#">Operations Policy</a><a href="#">Cookie Policy</a>
+    <span class="sp"></span><small>&copy; Concept</small>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Sections">
+  <a href="index.html">World</a>
+  <a href="classes.html">Classes</a>
+  <a href="news.html">News</a>
+  <a href="market.html">Market</a>
+</nav>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

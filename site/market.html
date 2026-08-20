@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market — Legend of YMIR</title>
+<meta name="description" content="Trade on the world. Live listings, transparent history and WEMIX settlement.">
+<meta property="og:title" content="Market — Legend of YMIR">
+<meta property="og:description" content="Trade on the world. Live listings, transparent history and WEMIX settlement.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+
+<!-- Site header. Duplicated verbatim across the 9 pages; edit with sed -i across site/*.html,
+     or move to a templating layer if it starts drifting. -->
+<header class="hdr sticky-hdr">
+  <a class="lock" href="index.html" aria-label="Legend of YMIR, home">
+    <span class="mark" aria-hidden="true"><i></i><i></i></span>
+    <span class="wordmark"><b>YMIR</b><small>LEGEND OF</small></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">World</a>
+    <a href="classes.html">Classes</a>
+    <a href="features.html">Features</a>
+    <a href="news.html">News</a>
+    <a href="rankings.html">Rankings</a>
+    <a href="market.html" aria-current="page">Market</a>
+    <a href="esports.html">Esports</a>
+    <a href="download.html">Download</a>
+  </nav>
+  <div class="hdr-right">
+    <span class="pill"><i class="dot" aria-hidden="true"></i><span>3 SERVERS LIVE</span></span>
+    <a class="signin" href="account.html">Sign in</a>
+    <a class="cta-hdr" href="account.html">Pre-register</a>
+  </div>
+  <details class="mnav">
+    <summary aria-label="Menu"><i></i><i></i></summary>
+    <div class="mnav-sheet">
+      <a href="index.html">World</a>
+      <a href="classes.html">Classes</a>
+      <a href="features.html">Features</a>
+      <a href="news.html">News</a>
+      <a href="rankings.html">Rankings</a>
+      <a href="market.html" aria-current="page">Market</a>
+      <a href="esports.html">Esports</a>
+      <a href="download.html">Download</a>
+      <a class="btn btn-gold" href="account.html">Pre-register free</a>
+    </div>
+  </details>
+</header>
+
+<main id="main">
+<div class="page">
+  <div class="row-end" style="margin-bottom:30px;">
+    <div>
+      <div class="eyebrow" style="margin-bottom:14px;">Marketplace</div>
+      <h2 class="h2">Trade on the world</h2>
+    </div>
+    <div class="mkt-stats">
+      <div><div class="v">12,480</div><div class="k">Live listings</div></div>
+      <div><div class="v">3.1M</div><div class="k">30d volume</div></div>
+      <div><div class="v">0.81</div><div class="k">WEMIX / USD</div></div>
+    </div>
+  </div>
+  <div class="filters" role="group" aria-label="Filter listings">
+    <button class="chip-tab" aria-pressed="true" data-cat="all">All</button>
+    <button class="chip-tab" aria-pressed="false" data-cat="weapons">Weapons</button>
+    <button class="chip-tab" aria-pressed="false" data-cat="armor">Armor</button>
+    <button class="chip-tab" aria-pressed="false" data-cat="runes">Runes</button>
+    <button class="chip-tab" aria-pressed="false" data-cat="mounts">Mounts</button>
+    <label class="search">
+      <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="6.5" cy="6.5" r="4.75"/><path d="M10 10l4.5 4.5"/></svg>
+      <span class="skip">Search listings</span>
+      <input type="search" id="mkt-search" placeholder="search 12,480 listings" autocomplete="off">
+    </label>
+  </div>
+  <div class="grid4" id="mkt-grid">
+      <article class="item" data-cat="weapons" data-name="gungnir replica, +7">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-mythic">Mythic</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Gungnir Replica, +7</span>
+          <span class="px"><b>412.00 WEMIX</b><small>$334</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="armor" data-name="frostvein plate cuirass">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-epic">Epic</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Frostvein Plate Cuirass</span>
+          <span class="px"><b>188.50 WEMIX</b><small>$153</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="runes" data-name="rune of bound thunder">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-rare">Rare</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Rune of Bound Thunder</span>
+          <span class="px"><b>64.20 WEMIX</b><small>$52</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="mounts" data-name="fenrir whelp saddle">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-mythic">Mythic</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Fenrir Whelp Saddle</span>
+          <span class="px"><b>905.00 WEMIX</b><small>$734</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="weapons" data-name="skald’s bone flute">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-epic">Epic</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Skald’s Bone Flute</span>
+          <span class="px"><b>142.80 WEMIX</b><small>$116</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="armor" data-name="valkyrie feather cloak">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-mythic">Mythic</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Valkyrie Feather Cloak</span>
+          <span class="px"><b>520.00 WEMIX</b><small>$422</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="runes" data-name="rune of the ninth gate">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-rare">Rare</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Rune of the Ninth Gate</span>
+          <span class="px"><b>38.90 WEMIX</b><small>$32</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+      <article class="item" data-cat="mounts" data-name="ashmane warhorse">
+        <div class="shot art art-flat art-dim" style="border:0;border-bottom:1px solid var(--hair);">
+          <span>ITEM ART</span>
+          <span class="tier tier-epic">Epic</span>
+        </div>
+        <div class="meta">
+          <span class="nm">Ashmane Warhorse</span>
+          <span class="px"><b>276.40 WEMIX</b><small>$224</small></span>
+          <button class="buy" type="button">Buy now</button>
+        </div>
+      </article>
+  </div>
+  <p class="empty" id="mkt-empty" hidden>No listings match that filter.</p>
+</div>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-top">
+    <div>
+      <div class="wm">LEGEND OF YMIR</div>
+      <p>Concept mockup — original design, not affiliated with the live site.</p>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Discord">DC</a><a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
+  <div class="policy">
+    <a href="#">Customer Center</a><a href="#">Terms of Use</a><a href="#">Privacy Policy</a>
+    <a href="#">Operations Policy</a><a href="#">Cookie Policy</a>
+    <span class="sp"></span><small>&copy; Concept</small>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Sections">
+  <a href="index.html">World</a>
+  <a href="classes.html">Classes</a>
+  <a href="news.html">News</a>
+  <a href="market.html" aria-current="page">Market</a>
+</nav>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

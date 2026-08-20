@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rankings — Legend of YMIR</title>
+<meta name="description" content="Realm standings, the inter-server reset countdown and cycle rewards.">
+<meta property="og:title" content="Rankings — Legend of YMIR">
+<meta property="og:description" content="Realm standings, the inter-server reset countdown and cycle rewards.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+
+<!-- Site header. Duplicated verbatim across the 9 pages; edit with sed -i across site/*.html,
+     or move to a templating layer if it starts drifting. -->
+<header class="hdr sticky-hdr">
+  <a class="lock" href="index.html" aria-label="Legend of YMIR, home">
+    <span class="mark" aria-hidden="true"><i></i><i></i></span>
+    <span class="wordmark"><b>YMIR</b><small>LEGEND OF</small></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">World</a>
+    <a href="classes.html">Classes</a>
+    <a href="features.html">Features</a>
+    <a href="news.html">News</a>
+    <a href="rankings.html" aria-current="page">Rankings</a>
+    <a href="market.html">Market</a>
+    <a href="esports.html">Esports</a>
+    <a href="download.html">Download</a>
+  </nav>
+  <div class="hdr-right">
+    <span class="pill"><i class="dot" aria-hidden="true"></i><span>3 SERVERS LIVE</span></span>
+    <a class="signin" href="account.html">Sign in</a>
+    <a class="cta-hdr" href="account.html">Pre-register</a>
+  </div>
+  <details class="mnav">
+    <summary aria-label="Menu"><i></i><i></i></summary>
+    <div class="mnav-sheet">
+      <a href="index.html">World</a>
+      <a href="classes.html">Classes</a>
+      <a href="features.html">Features</a>
+      <a href="news.html">News</a>
+      <a href="rankings.html" aria-current="page">Rankings</a>
+      <a href="market.html">Market</a>
+      <a href="esports.html">Esports</a>
+      <a href="download.html">Download</a>
+      <a class="btn btn-gold" href="account.html">Pre-register free</a>
+    </div>
+  </details>
+</header>
+
+<main id="main">
+<div class="page">
+  <div class="row-end" style="margin-bottom:34px;">
+    <div>
+      <div class="eyebrow" style="margin-bottom:14px;">Server battle</div>
+      <h2 class="h2">Beyond nations, beyond servers</h2>
+    </div>
+    <div class="countdown">
+      <div class="label" style="color:var(--gold);font-size:9px;">Next inter-server reset</div>
+      <div class="v" id="countdown" data-reset-hours="6.2394">06 : 14 : 22</div>
+    </div>
+  </div>
+  <div class="rank-grid">
+    <div class="table">
+      <div class="table-hd">
+        <b>Realm standings · Week 14</b>
+        <small>updated 4m ago</small>
+      </div>
+      <table style="width:100%;border-collapse:collapse;">
+        <caption class="skip">Realm standings for week 14</caption>
+        <thead>
+          <tr class="trow thead">
+            <th scope="col" style="text-align:left;">Rank</th><th scope="col" style="text-align:left;">Server</th>
+            <th scope="col" class="gld" style="text-align:left;">Guild</th>
+            <th scope="col" style="text-align:left;">Points</th><th scope="col" style="text-align:left;">Trend</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="trow">
+            <td class="rk rk-top">01</td>
+            <td class="srv"><i aria-hidden="true"></i>Jotunheim-04</td>
+            <td class="gld">Ironmaw</td>
+            <td class="pts">184,920</td>
+            <td class="trd up">▲ 2</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk rk-top">02</td>
+            <td class="srv"><i aria-hidden="true"></i>Midgard-11</td>
+            <td class="gld">Nine Nails</td>
+            <td class="pts">178,410</td>
+            <td class="trd up">▲ 1</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk rk-top">03</td>
+            <td class="srv"><i aria-hidden="true"></i>Alfheim-02</td>
+            <td class="gld">Gullveig</td>
+            <td class="pts">171,065</td>
+            <td class="trd down">▼ 2</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk">04</td>
+            <td class="srv"><i aria-hidden="true"></i>Niflheim-07</td>
+            <td class="gld">Black Tide</td>
+            <td class="pts">166,300</td>
+            <td class="trd flat">— 0</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk">05</td>
+            <td class="srv"><i aria-hidden="true"></i>Vanaheim-01</td>
+            <td class="gld">Sunder</td>
+            <td class="pts">158,742</td>
+            <td class="trd up">▲ 4</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk">06</td>
+            <td class="srv"><i aria-hidden="true"></i>Muspell-09</td>
+            <td class="gld">Emberkin</td>
+            <td class="pts">150,118</td>
+            <td class="trd down">▼ 1</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk">07</td>
+            <td class="srv"><i aria-hidden="true"></i>Svartalf-03</td>
+            <td class="gld">Deepforge</td>
+            <td class="pts">144,905</td>
+            <td class="trd up">▲ 3</td>
+          </tr>
+          <tr class="trow">
+            <td class="rk">08</td>
+            <td class="srv"><i aria-hidden="true"></i>Helheim-06</td>
+            <td class="gld">Grave Choir</td>
+            <td class="pts">139,220</td>
+            <td class="trd down">▼ 3</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="rank-side">
+      <div class="art art-flat art-dim"><span>SIEGE MAP · PLACEHOLDER</span></div>
+      <div class="card">
+        <div class="label" style="margin-bottom:16px;">Cycle rewards</div>
+        <div class="kv"><span>Realm 1st</span><span>40,000 WEMIX</span></div>
+        <div class="kv"><span>Realm 2nd</span><span>18,000 WEMIX</span></div>
+        <div class="kv"><span>Top 8</span><span>4,000 WEMIX</span></div>
+      </div>
+      <a class="btn btn-solid btn-block" href="account.html">Register a server</a>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-top">
+    <div>
+      <div class="wm">LEGEND OF YMIR</div>
+      <p>Concept mockup — original design, not affiliated with the live site.</p>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Discord">DC</a><a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
+  <div class="policy">
+    <a href="#">Customer Center</a><a href="#">Terms of Use</a><a href="#">Privacy Policy</a>
+    <a href="#">Operations Policy</a><a href="#">Cookie Policy</a>
+    <span class="sp"></span><small>&copy; Concept</small>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Sections">
+  <a href="index.html">World</a>
+  <a href="classes.html">Classes</a>
+  <a href="news.html">News</a>
+  <a href="market.html">Market</a>
+</nav>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
